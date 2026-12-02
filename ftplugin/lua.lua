@@ -2,7 +2,7 @@ require("nvim-treesitter").install({
 	"lua",
 })
 
-vim.treesitter.start()
+pcall(vim.treesitter.start)
 
 require("conform").setup({
 	formatters_by_ft = {
