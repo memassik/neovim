@@ -8,6 +8,9 @@ require("conform").formatters_by_ft.cpp = {
 	"clang-format",
 }
 
+vim.bo.formatexpr = "v:lua.require'conform'.formatexpr()"
+vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+
 vim.lsp.config["clangd"] = {
 	cmd = {
 		"clangd",
